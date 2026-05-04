@@ -1,0 +1,10 @@
+2026-04-04 16:53:48,664 - agent - INFO - logger_handler.py:53 - 信息日志
+2026-04-04 16:53:48,664 - agent - ERROR - logger_handler.py:54 - 错误日志
+2026-04-04 16:53:48,665 - agent - WARNING - logger_handler.py:55 - 警告日志
+2026-04-04 16:53:48,665 - agent - DEBUG - logger_handler.py:56 - 调试日志
+2026-04-04 21:43:42,162 - agent - INFO - vector_store.py:77 - [加载知识库]C:\Users\Maverick\OneDrive\个人学习\项目\Python编程项目\AI大模型RAG与智能体开发\LangChainRAG开发\Agent智能体项目\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-04-04 21:43:42,168 - agent - INFO - vector_store.py:77 - [加载知识库]C:\Users\Maverick\OneDrive\个人学习\项目\Python编程项目\AI大模型RAG与智能体开发\LangChainRAG开发\Agent智能体项目\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-04-04 21:43:42,172 - agent - INFO - vector_store.py:77 - [加载知识库]C:\Users\Maverick\OneDrive\个人学习\项目\Python编程项目\AI大模型RAG与智能体开发\LangChainRAG开发\Agent智能体项目\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-04-04 21:43:42,177 - agent - INFO - vector_store.py:77 - [加载知识库]C:\Users\Maverick\OneDrive\个人学习\项目\Python编程项目\AI大模型RAG与智能体开发\LangChainRAG开发\Agent智能体项目\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-04 21:43:42,181 - agent - INFO - vector_store.py:77 - [加载知识库]C:\Users\Maverick\OneDrive\个人学习\项目\Python编程项目\AI大模型RAG与智能体开发\LangChainRAG开发\Agent智能体项目\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-04 21:43:42,185 - agent - INFO - vector_store.py:77 - [加载知识库]C:\Users\Maverick\OneDrive\个人学习\项目\Python编程项目\AI大模型RAG与智能体开发\LangChainRAG开发\Agent智能体项目\data\选购指南.txt内容已经存在知识库内，跳过
